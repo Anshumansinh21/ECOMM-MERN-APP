@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.homepage {
+  overflow-x: hidden;
+}
+
+/* Animation for product cards */
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom scrollbar for product list */
+.product-list-container {
+  scrollbar-width: thin;
+  scrollbar-color: #c5c5c5 transparent;
+}
+
+.product-list-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.product-list-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.product-list-container::-webkit-scrollbar-thumb {
+  background-color: #c5c5c5;
+  border-radius: 3px;
+}
